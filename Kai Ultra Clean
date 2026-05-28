@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kai Ultra Clean</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f9ff;
+      color:#002b6b;
+    }
+
+    header{
+      background:#0057d8;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+    }
+
+    .hero{
+      padding:50px 20px;
+      text-align:center;
+      background:linear-gradient(to right,#ffffff,#d9f0ff);
+    }
+
+    .hero img{
+      width:300px;
+      max-width:100%;
+      border-radius:20px;
+      margin-top:20px;
+    }
+
+    .hero h2{
+      font-size:45px;
+      margin-bottom:20px;
+      color:#003399;
+    }
+
+    .hero p{
+      font-size:20px;
+      max-width:700px;
+      margin:auto;
+      line-height:1.6;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 30px;
+      background:#ffd400;
+      color:#002b6b;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+    }
+
+    .features{
+      padding:60px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .features h2{
+      margin-bottom:40px;
+      font-size:36px;
+    }
+
+    .feature-box{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .card{
+      background:#eef6ff;
+      width:250px;
+      padding:25px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#0057d8;
+    }
+
+    .products{
+      background:#dff2ff;
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    .products h2{
+      font-size:36px;
+      margin-bottom:40px;
+    }
+
+    .product-card{
+      background:white;
+      width:300px;
+      margin:auto;
+      padding:20px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .product-card img{
+      width:100%;
+      border-radius:15px;
+    }
+
+    .about{
+      padding:60px 20px;
+      text-align:center;
+      background:white;
+    }
+
+    .about h2{
+      font-size:36px;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    .contact{
+      background:#0057d8;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    footer{
+      background:#002b6b;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <h1>Kai Ultra Clean</h1>
+    <p>Sparkling Clean Every Time</p>
+  </header>
+
+  <section class="hero">
+
+    <h2>Powerful Cleaning For Every Home</h2>
+
+    <p>
+      Kai Ultra Clean provides powerful laundry detergents and dishwashing liquids
+      designed to remove stains, grease and dirt while leaving a fresh long-lasting fragrance.
+    </p>
+
+    <a href="#" class="btn">Shop Now</a>
+
+    <br><br>
+
+    <img src="10237.png" alt="Kai Ultra Clean">
+
+  </section>
+
+  <section class="features">
+
+    <h2>Why Choose Kai?</h2>
+
+    <div class="feature-box">
+
+      <div class="card">
+        <h3>Powerful Stain Removal</h3>
+        <p>Removes tough stains quickly and effectively.</p>
+      </div>
+
+      <div class="card">
+        <h3>Fresh Fragrance</h3>
+        <p>Leaves clothes and dishes smelling fresh all day.</p>
+      </div>
+
+      <div class="card">
+        <h3>Gentle Formula</h3>
+        <p>Tough on dirt but gentle on fabrics and hands.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="products">
+
+    <h2>Our Products</h2>
+
+    <div class="product-card">
+
+      <img src="10237.png" alt="Kai Products">
+
+      <h3>Kai Laundry & Dishwashing Range</h3>
+
+      <p>
+        Deep cleaning detergents and dishwashing liquids for sparkling clean results every time.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="about">
+
+    <h2>About Kai Ultra Clean</h2>
+
+    <p>
+      Kai Ultra Clean is committed to delivering high-quality cleaning products
+      that keep homes fresh, clean and hygienic. Our advanced formulas help
+      families enjoy a brighter and cleaner lifestyle every day.
+    </p>
+
+  </section>
+
+  <section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: info@kaiultraclean.com</p>
+
+    <p>Phone: +27 00 000 0000</p>
+
+  </section>
+
+  <footer>
+    © 2026 Kai Ultra Clean. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
